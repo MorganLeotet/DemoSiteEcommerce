@@ -1,0 +1,220 @@
+.container {
+    font-family: 'Raleway';
+    height: 100vh;
+}
+header {
+    color: #ffff;
+}
+
+.header_title {
+    background-color: #c80000;
+    padding: 1rem;
+}
+
+.header_mini {
+    font-size: 0.5em;
+}
+
+.header_subtitle {
+    background-color: #666;
+    padding: 1rem;
+    text-align: center;
+    font-size: 1.4rem;
+    font-weight: normal;
+}
+
+.article-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin: 1rem;
+
+    .fig {
+        width: 150 px;
+        border: 1px solid #666;
+        padding: 0.5rem;
+
+/* on peut mettre l'article "fig" en display : flex-column pour display en colonne les enfants de l'article : "img, game,name,
+desc et button, ça permet de repartir l'espace restant en vertical et d'ajouter un margin global : gap */
+
+    .fig_game {
+        color: #ccc;
+        border-bottom: 1px solid #ccc;
+        text-transform: uppercase;
+        font-size: 0.7rem;
+    }
+    
+    .fig_btn {
+        border: none;
+        background-color: #c80000;
+        color: #ffff;
+        width: 100%;
+/* on le button en display flex pour display flex ses 2 enfants : le texte et le prix */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .fig_price {
+        font-size: 1.2rem;
+        font-weight: bold;
+    }
+
+    .fig_btn a {
+        text-decoration: none;
+        color: #ffffff;
+    }
+    }
+}
+
+.solde {
+    background-color: #c80000;
+    border-radius: 0px 5px 5px 0px;
+    writing-mode: vertical-lr;
+    text-orientation: upright;
+    font-weight: bold;
+    color: #ffffff;
+    padding: 0.2rem;
+    width: 30px;
+    height: 120px;
+    top: 50%;
+    position: fixed;
+
+}
+
+/* mise en forme des blocks formulaires */
+
+.form-container_title {
+    margin: 2rem 0 5rem 25%;
+}
+
+.form-container {
+    display: flex;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #ccc;
+    margin: 0 28%;
+    justify-content: space-around;
+    margin-bottom: 2rem;
+
+    .form_blockone {
+        width: 50%;
+        height: 25%;
+        color: #666;
+    }
+
+    .form_blocktwo {
+        width: 50%;
+        height: 25%;
+
+    }
+}
+
+.block-title {
+    color: #666;
+    margin: 1rem 0 .7rem 1rem;
+}
+
+.btn-radio {
+    margin: 1rem 0 .7rem 1rem;
+}
+
+.checkbox {
+    margin: 1rem 0 .2rem 1rem;
+}
+
+.adresse {
+    margin: 1rem 0 .2rem 1rem;
+}
+
+.text {
+    background-color: #f8f8f8;
+    border: none;
+    border-bottom: 1px solid #666;
+}
+
+.infos {
+    margin: 1rem 0 .2rem 1rem;
+}
+
+.mini_text {
+    font-size: .8rem;
+}
+
+.mini_block {
+    border: none;
+    border-bottom: 1px solid #666;
+    background-color: #f8f8f8;
+}
+
+.price-container {
+    display: flex;
+    justify-content: center;
+    border-bottom: 2px solid #f8f8f8;
+    margin: 0 28%;
+    height: 7%;
+}
+
+.montant {
+    background-color: #ffffff;
+    box-shadow:2px 2px 2px #666;
+    border-radius: 10px;
+    height: 5%;
+    width: 98%;
+    margin-top: 1rem;
+}
+
+.text_prix {
+    font-weight: bold;
+    padding: 1rem;
+    margin-left: 2rem;
+}
+
+.prix {
+    color: #c80000;
+    font-size: 1.5rem;
+    margin-left: 34%;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ccc;
+    margin: 3rem 28%;
+    padding-bottom: 3rem;
+    height: 7%;
+}
+
+.achat {
+    margin-left: 2rem;
+    width: 12rem;
+    height: 3rem;
+    font-weight: bold;
+    background-color: #efefef;
+    border: none;
+}
+
+.payer {
+    margin-right: 2rem;
+    width: 12rem;
+    height: 3rem;
+    background-color: #c80000;
+    border: none;
+    color: #ffffff;
+    font-weight:bold;
+}
+
+.footer {
+    background-color: #666;
+    color:#ffff;
+    text-align: center;
+    padding: 1rem;
+}
+
+
+
+
+
+
+
