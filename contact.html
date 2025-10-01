@@ -14,84 +14,85 @@
         </header>
 
         <main>
-            <h2 class="form-container_title">Préferences de livraison</h2>
+            <form action="">
+                <legend class="form-container_title">Préferences de livraison</legend>
 
-            <div class="form-container">
+                <fieldset class="form-container">
 
-                <article class="form_blockone">
-                    <h3 class="block-title">Où souhaitez-vous être livré ?</h3>
+                    <article class="form_blockone">
+                        <legend class="block-title">Où souhaitez-vous être livré ?</legend>
 
-                    <div class="btn-radio">
-                        <input type="radio" id="courante" name="adresse">
-                        <label for="courante">Mon Adresse courante</label>
-                    </div>
+                        <div class="btn-radio">
+                            <input type="radio" id="courante" name="adresse">
+                            <label for="courante">Mon Adresse courante</label>
+                        </div>
 
-                    <div class="btn-radio">
-                        <input type="radio" id="autre" name="adresse">
-                        <label for="adresse">Autre adresse</label>
-                    </div>
+                        <div class="btn-radio">
+                            <input type="radio" id="autre" name="adresse">
+                            <label for="adresse">Autre adresse</label>
+                        </div>
 
-                    <h3 class="block-title">Options</h3>
+                        <h3 class="block-title">Options</h3>
 
-                    <div class="checkbox">
-                        <input type="checkbox" id="check" name="option">
-                        <label for="option">Suivi de livraison par sms (inclus)</label>
-                    </div>
+                        <div class="checkbox">
+                            <input type="checkbox" id="check" name="option">
+                            <label for="option">Suivi de livraison par sms (inclus)</label>
+                        </div>
 
-                    <div class="checkbox">
-                        <input type="checkbox" id="check" name="option">
-                        <label for="option">Satisfait ou remboursé (+ 2 euros)</label>
-                    </div>
+                        <div class="checkbox">
+                            <input type="checkbox" id="check" name="option">
+                            <label for="option">Satisfait ou remboursé (+ 2 euros)</label>
+                        </div>
 
-                    <div class="checkbox">
-                        <input type="checkbox" id="check" name="option">
-                        <label for="option">Garantie 2 ans (+ 10 euros)</label>
-                    </div>
-                </article>
+                        <div class="checkbox">
+                            <input type="checkbox" id="check" name="option">
+                            <label for="option">Garantie 2 ans (+ 10 euros)</label>
+                        </div>
+                    </article>
 
-                <article class="form_blocktwo">
-                    <h3 class="block-title">Adresse</h3>
+                    <article class="form_blocktwo">
+                        <h3 class="block-title">Adresse</h3>
 
-                    <div class="adresse">
-                        <label for="rue">Rue</label>
-                        <br>
-                        <input class="text" type="text" id="rue" name="rue" size="33">
-                    </div>
+                        <div class="adresse">
+                            <label for="rue">Rue</label>
+                            <br>
+                            <input class="text" type="text" id="rue" name="rue" size="33">
+                        </div>
 
-                    <div class="adresse">
-                        <label for="code">Code Postal</label>
-                        <br>
-                        <input class="text" type="text" id="code" name="code" size="33">
-                    </div>
+                        <div class="adresse">
+                            <label for="code">Code Postal</label>
+                            <br>
+                            <input class="text" type="text" id="code" name="code" size="33">
+                        </div>
 
-                    <div class="adresse">
-                        <label for="ville">Ville</label>
-                        <br>
-                        <input class="text" type="text" id="ville" name="ville" size="33">
-                    </div>
+                        <div class="adresse">
+                            <label for="ville">Ville</label>
+                            <br>
+                            <input class="text" type="text" id="ville" name="ville" size="33">
+                        </div>
 
-                    <h3 class="block-title">Informations complémentaires</h3>
+                        <h3 class="block-title">Informations complémentaires</h3>
 
-                    <div class="infos">
-                        <label class="mini_text" for="info">interphone, bâtiment, etc.</label>
-                        <br>
-                        <textarea class="mini_block" id="info" name="info"></textarea>
-                    </div>
+                        <div class="infos">
+                            <label class="mini_text" for="info">interphone, bâtiment, etc.</label>
+                            <br>
+                            <textarea class="mini_block" id="info" name="info"></textarea>
+                        </div>
 
-                </article>
-            </div>
+                    </article>
+                </fieldset>
 
-            <div class="price-container">
-                <article class="montant">
-                    <p class="text_prix">Montant total à régler : <span class="prix">197€</span></p>
-                </article>
-            </div>
+                <div class="price-container">
+                    <article class="montant">
+                        <p class="text_prix">Montant total à régler : <span class="prix">197€</span></p>
+                    </article>
+                </div>
 
-            <div class="btn-container">
-                <button class="achat">Continuer vos achats</button>
-                <button class="payer">Valider et payer</button>
-            </div>
-
+                <div class="btn-container">
+                    <button class="achat">Continuer vos achats</button>
+                    <button class="payer">Valider et payer</button>
+                </div>
+            </form>
         </main>
 
         <div class="solde">soldes</div>
